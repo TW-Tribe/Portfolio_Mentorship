@@ -1,0 +1,88 @@
+
+/* 1. Global settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263449;
+    line-height: 1.7;
+}
+
+/* 2. Header */
+header {
+    background: #172b4d;
+    color: white;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #b9dce0;
+    font-size: 18px;
+}
+
+/* 3. Main content */
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+/* 4. Section headings */
+h2 {
+    color: #087f8c;
+    border-bottom: 2px solid #e4eef2;
+    padding-bottom: 10px;
+}
+
+/* 5. Project links */
+a {
+    color: #087f8c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #e39a27;
+    text-decoration: underline;
+}
+
+/* 6. Footer */
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* 7. Mobile responsiveness */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
